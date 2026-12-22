@@ -1,0 +1,19 @@
+{
+  "name": "gift-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "test": "node --test tests/*.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "@fontsource/nunito-sans": "5.3.1",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

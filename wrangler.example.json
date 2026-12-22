@@ -1,0 +1,1 @@
+{"name":"gift-calendar","main":"worker.js","compatibility_date":"2025-12-01","assets":{"directory":"dist","binding":"ASSETS"},"d1_databases":[{"binding":"DB","database_name":"gift-calendar","database_id":"REPLACE_WITH_DATABASE_ID"}]}
